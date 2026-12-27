@@ -1,0 +1,6 @@
+{
+  "name": "RupayFlow",
+  "description": "Mobile-first INR Expense & Subscription Tracker with Safe-to-Spend, carry-over budgets, forecasts, UPI AutoPay alerts, and CSV import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

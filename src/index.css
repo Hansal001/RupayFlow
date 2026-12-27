@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-canvas: #F4F7FA;
+  --color-mint-bg: #ECFDF5;
+  --color-mint-ink: #045C42;
+  --color-amber-bg: #FFFBEB;
+  --color-amber-ink: #854000;
+  --color-lavender-bg: #F5F3FF;
+  --color-lavender-ink: #5B21B6;
+  --color-blush-bg: #FEF2F2;
+  --color-blush-ink: #991B1B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F4F7FA;
+    color: #0F172A;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #F4F7FA;
+    overflow-x: hidden;
+    min-height: 100dvh;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid #045C42;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom subtle scrollbars for horizontal chip strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
